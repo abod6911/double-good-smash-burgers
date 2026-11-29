@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Archivo Black', sans-serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100dvh;
+    width: 100vw;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-receipt {
+  font-family: var(--font-mono);
+}
+
+/* Custom red hand cursor mode on desktop non-touch workspaces */
+.cursor-hand-active,
+.cursor-hand-active * {
+  cursor: none !important;
+}
+
+.cursor-hand-active input,
+.cursor-hand-active select,
+.cursor-hand-active textarea {
+  cursor: text !important;
+}
+
+/* Realistic warm sunlit light-oak / birch wooden countertop */
+.wood-countertop {
+  background-color: #e4c59a;
+  background-image:
+    radial-gradient(ellipse 90% 42% at 50% -6%, rgba(255, 224, 148, 0.72) 0%, rgba(255, 210, 120, 0.25) 45%, rgba(228, 197, 154, 0) 75%),
+    radial-gradient(circle at 50% 54%, rgba(255, 245, 226, 0.38) 0%, rgba(186, 142, 92, 0.14) 70%, rgba(132, 94, 54, 0.24) 100%),
+    repeating-linear-gradient(
+      92deg,
+      rgba(155, 108, 60, 0.035) 0px,
+      rgba(155, 108, 60, 0.035) 2px,
+      transparent 2px,
+      transparent 11px,
+      rgba(255, 242, 214, 0.05) 11px,
+      rgba(255, 242, 214, 0.05) 15px,
+      transparent 15px,
+      transparent 29px
+    ),
+    repeating-linear-gradient(
+      88deg,
+      rgba(130, 88, 46, 0.04) 0px,
+      rgba(130, 88, 46, 0.04) 1px,
+      transparent 1px,
+      transparent 23px
+    ),
+    linear-gradient(180deg, #ecd0a8 0%, #e0bd8e 52%, #d4ad7a 100%);
+}
+
+/* Subtle horizontal scrollbar hiding for mobile dock */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
